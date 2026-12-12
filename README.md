@@ -8,23 +8,23 @@ Bring your own IPTV sources together in a remote-friendly TV interface. Browse l
 
 ### Home
 
-A starting point for featured titles, recently watched channels and your watchlist.
+Find channels from your source on the home screen.
 
-![Sofatuner home screen with featured demo titles](screenshots/home.png)
+![Sofatuner home screen with channels from iptv-org Netherlands](screenshots/home.png)
 
 ### Programme guide
 
 See channels and upcoming programmes at a glance, with filters for favourites and groups.
 
-![Programme guide showing fictional demo channels and programmes](screenshots/guide.png)
+![Programme guide with channels from iptv-org Netherlands](screenshots/guide.png)
 
-### Movies and series
+### Search
 
-Explore your library by category and open titles for more details.
+Find channels across your source from one search screen.
 
-![Movie library showing fictional demo titles](screenshots/movies.png)
+![Search results for channels from iptv-org Netherlands](screenshots/search.png)
 
-*Screenshots show the built-in demo account with fictional titles and channels. Artwork, listings and availability depend on your source.*
+*Screenshots use the public [iptv-org Netherlands playlist](https://github.com/iptv-org/iptv). Channels and guide data depend on your source.*
 
 ## Install with Homebrew Channel
 
