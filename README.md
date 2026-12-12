@@ -2,6 +2,30 @@
 
 An IPTV player for your own Xtream Codes and M3U sources, for LG webOS 4 and later. This repository holds the files [Homebrew Channel](https://www.webosbrew.org/) needs to install it and keep it up to date. The app has no channels or subscriptions of its own.
 
+## Made for the big screen
+
+Bring your own IPTV sources together in a remote-friendly TV interface. Browse live channels, see what's on, and find movies and series from your own library.
+
+### Home
+
+A starting point for featured titles, recently watched channels and your watchlist.
+
+![Sofatuner home screen with featured demo titles](screenshots/home.png)
+
+### Programme guide
+
+See channels and upcoming programmes at a glance, with filters for favourites and groups.
+
+![Programme guide showing fictional demo channels and programmes](screenshots/guide.png)
+
+### Movies and series
+
+Explore your library by category and open titles for more details.
+
+![Movie library showing fictional demo titles](screenshots/movies.png)
+
+*Screenshots show the built-in demo account with fictional titles and channels. Artwork, listings and availability depend on your source.*
+
 ## Install with Homebrew Channel
 
 1. On the TV, open **Homebrew Channel** and press the gear icon.
