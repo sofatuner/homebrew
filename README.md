@@ -43,15 +43,27 @@ The app runs without root. Recording and timeshift to a USB drive need a rooted 
 
 ## Home server (optional)
 
-Each GitHub release also includes `sofatuner-home-server-<version>.tar.gz` (plus its `.sha256` checksum) for running the optional LAN home server on a Linux host, Raspberry Pi, or container with **Node.js 18+**. It shares Xtream account pools, client provisioning (`/provision`), preferences, series recordings, and Home Assistant integration across your devices.
+Each GitHub release also includes `sofatuner-home-server-<version>.tar.gz` (plus its `.sha256` checksum) for running the optional LAN home server on a Linux host, Raspberry Pi, or container with **Node.js 18+**.
+
+### How it works
+
+- **Account pool**: Add one or more Xtream Codes logins to the home server and it lends a free account to each device while it watches, releasing it when playback stops. Devices on one-stream accounts no longer kick each other off, and travelling devices can borrow a login for a set period.
+- **Pairing & provisioning (`/provision`)**: Open **Pair with home server** on a TV, phone, or browser to get a 6-character code, then approve it in the web console at `http://<server-ip>:8744/provision`. From there you can manage each device's sources, settings, favourites, pinned/hidden groups, and health.
+- **Browser & phone web app**: The home server serves Sofatuner directly at `http://<server-ip>:8744/` for browsers and phones on your network.
+- **Series recordings & background downloads**: Schedule whole series or download VOD and catch-up programmes on the home server — it claims a free pool account automatically and records even when all TVs are off, then streams saved recordings to your devices over HTTP.
+- **Shared preferences & Home Assistant**: Optionally sync favourites, channel groups, hidden items, and your Home Assistant connection across paired devices.
+- **Rooted TV updates & remote support**: Offer signed updates over your LAN and manage rooted TVs from the console.
+
+### Quick start
 
 ```sh
+sha256sum -c sofatuner-home-server-<version>.tar.gz.sha256
 tar -xzf sofatuner-home-server-<version>.tar.gz
 cd sofatuner-home-server-<version>
 IPTV_HOST_DATA=/var/lib/iptv-host IPTV_HOST_PORT=8744 node host/main.js
 ```
 
-An example systemd unit is included at `host/iptv-host.service`. Accounts, client pairings, and recordings live under `IPTV_HOST_DATA` and are configured on your own machine — no credentials are included in the package.
+On first start, the server prints a temporary password for `admin` in its log — open `http://<server-ip>:8744/provision` to sign in, set your own password, add accounts, and pair your TVs. An example systemd unit is included at `host/iptv-host.service`. All accounts, pairings, and recordings live under `IPTV_HOST_DATA` on your own machine; no credentials are included in the package.
 
 ## What it does
 
