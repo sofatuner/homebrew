@@ -41,6 +41,18 @@ Find channels across your source from one search screen.
 
 The app runs without root. Recording and timeshift to a USB drive need a rooted TV.
 
+## Home server (optional)
+
+Each GitHub release also includes `sofatuner-home-server-<version>.tar.gz` (plus its `.sha256` checksum) for running the optional LAN home server on a Linux host, Raspberry Pi, or container with **Node.js 18+**. It shares Xtream account pools, client provisioning (`/provision`), preferences, series recordings, and Home Assistant integration across your devices.
+
+```sh
+tar -xzf sofatuner-home-server-<version>.tar.gz
+cd sofatuner-home-server-<version>
+IPTV_HOST_DATA=/var/lib/iptv-host IPTV_HOST_PORT=8744 node host/main.js
+```
+
+An example systemd unit is included at `host/iptv-host.service`. Accounts, client pairings, and recordings live under `IPTV_HOST_DATA` and are configured on your own machine — no credentials are included in the package.
+
 ## What it does
 
 ### Your sources and library
