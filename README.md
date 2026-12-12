@@ -54,6 +54,32 @@ Each GitHub release also includes `sofatuner-home-server-<version>.tar.gz` (plus
 - **Shared preferences & Home Assistant**: Optionally sync favourites, channel groups, hidden items, and your Home Assistant connection across paired devices.
 - **Rooted TV updates & remote support**: Offer signed updates over your LAN and manage rooted TVs from the console.
 
+### Provisioning dashboard
+
+#### Clients
+
+Manage paired TVs and phones, inspect playback health, edit sources, settings, and preferences, or open the virtual Magic Remote and TV recovery tools.
+
+![Provisioning dashboard — Clients tab](screenshots/provision-clients.png)
+
+#### Recordings
+
+Monitor active recordings and downloads, see disk usage and pool capacity, cancel scheduled timers, and browse or watch saved recordings.
+
+![Provisioning dashboard — Recordings tab](screenshots/provision-recordings.png)
+
+#### Accounts
+
+Manage the shared Xtream Codes account pool, see which device is using or borrowing each login, and end travel loans.
+
+![Provisioning dashboard — Accounts tab](screenshots/provision-accounts.png)
+
+#### Updates
+
+Track app versions across paired devices, trigger updates on rooted TVs, and monitor TV updater check-ins.
+
+![Provisioning dashboard — Updates tab](screenshots/provision-updates.png)
+
 ### Quick start
 
 ```sh
