@@ -43,10 +43,33 @@ The app runs without root. Recording and timeshift to a USB drive need a rooted 
 
 ## What it does
 
-- Live TV with a programme guide, catch-up, movies and series
-- Timeshift and recording to a USB drive
-- Subtitles, audio track choice, Dolby and HDR badges
-- Home Assistant lights and dashboards (optional)
+### Your sources and library
+
+- Connect and save Xtream Codes accounts or M3U playlists, with support for multiple sources and an offline demo account.
+- Browse live TV, movies and series by category; search your library and continue watching from saved positions.
+- Keep favourites and a watchlist, and organise channels and groups: reorder, hide, pin, and choose channel numbering.
+- Optionally show trending series and recent movie releases on Home with your own TMDB API key.
+
+### Live TV and the guide
+
+- Browse a full-screen programme guide, channel lists and a mini guide while watching. Xtream and XMLTV guide data are supported.
+- Tune a current programme, set a reminder for an upcoming one, or play catch-up when your provider offers it.
+- Pause and rewind live TV with local timeshift; schedule and manage recordings, and download available catch-up programmes, movies and episodes to your recording drive.
+- Navigate with the LG remote, including channel numbers, on-screen controls and hold-to-edit actions.
+
+### Playback and viewing
+
+- Choose available audio and subtitle tracks, adjust subtitle appearance and picture size, and sync audio and subtitles where supported.
+- See stream details and Dolby, HDR and resolution indicators when available; use the connection screen to inspect playback and network conditions.
+- Resume movies and episodes, and move between episodes from the player.
+
+### Optional integrations
+
+- Use the assistant with your own OpenRouter key to find titles, channels and guide events, manage your watchlist and organise channel groups.
+- Connect Home Assistant to control lights and view supported dashboards from the TV.
+- Pair with a home server to share sources, preferences and Home Assistant settings across supported devices, or to receive updates on a rooted TV.
+
+Features and programme data depend on your source, TV and setup. USB recording and local timeshift require a rooted TV and suitable storage; catch-up requires provider support. The assistant, TMDB and Home Assistant require their own configuration.
 
 Tested on webOS 4 and webOS 26. Sign-in details for your sources are stored unencrypted in the app's own storage on the TV.
 
