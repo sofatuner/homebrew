@@ -10,23 +10,47 @@ Bring your own IPTV sources together in a remote-friendly TV interface. Browse l
 
 ### Home
 
-Find channels from your source on the home screen.
+Browse live channels, movies, and series from your source on one remote-friendly home screen.
 
-![Sofatuner home screen with channels from iptv-org Netherlands](screenshots/home.png)
+![Sofatuner home screen](screenshots/home.png)
 
 ### Programme guide
 
-See channels and upcoming programmes at a glance, with filters for favourites and groups.
+See channels and upcoming programmes at a glance, with a live preview window, current-time indicator, and filters for favourites and groups.
 
-![Programme guide with channels from iptv-org Netherlands](screenshots/guide.png)
+![Programme guide](screenshots/guide.png)
+
+### Live TV channel list
+
+Open the channel list while watching to see what is on now with progress bars, filter by group or number, and toggle favourites with a single press.
+
+![Live TV side channel list with favourites](screenshots/live-channels.png)
+
+### Movies
+
+Browse your on-demand movie library by category with ratings and posters.
+
+![Movies library](screenshots/movies.png)
+
+### Series & episodes
+
+Inspect series synopses, add titles to your watchlist, switch seasons, and play or download individual episodes.
+
+![Series detail screen with seasons and episodes](screenshots/series-detail.png)
 
 ### Search
 
-Find channels across your source from one search screen.
+Find live channels, movies, and series across your source from one search screen.
 
-![Search results for channels from iptv-org Netherlands](screenshots/search.png)
+![Search results across live TV and movies](screenshots/search.png)
 
-*Screenshots use the public [iptv-org Netherlands playlist](https://github.com/iptv-org/iptv). Channels and guide data depend on your source.*
+### Settings
+
+Switch themes, manage content sources and home server pairing, and configure playback, subtitles, and integrations.
+
+![Settings screen](screenshots/settings.png)
+
+*Screenshots use a fictional sample library. Channels, artwork, and guide data depend on your own source.*
 
 ## Install with Homebrew Channel
 
