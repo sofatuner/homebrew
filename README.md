@@ -1,5 +1,7 @@
 # Sofatuner for LG webOS TVs
 
+![Sofatuner splash screen](screenshots/splash.png)
+
 An IPTV player for your own Xtream Codes and M3U sources, for LG webOS 4 and later. This repository holds the files [Homebrew Channel](https://www.webosbrew.org/) needs to install it and keep it up to date. The app has no channels or subscriptions of its own.
 
 ## Made for the big screen
