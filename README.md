@@ -75,7 +75,7 @@ Each GitHub release also includes `sofatuner-home-server-<version>.tar.gz` (plus
 - **Pairing & provisioning (`/provision`)**: Open **Pair with home server** on a TV, phone, or browser to get a 6-character code, then approve it in the web console at `http://<server-ip>:8744/provision`. From there you can manage each device's sources, settings, favourites, pinned/hidden groups, and health.
 - **Browser & phone web app**: The home server serves Sofatuner directly at `http://<server-ip>:8744/` for browsers and phones on your network.
 - **Series recordings & background downloads**: Schedule whole series or download VOD and catch-up programmes on the home server — it claims a free pool account automatically and records even when all TVs are off, then streams saved recordings to your devices over HTTP.
-- **Shared preferences & Home Assistant**: Optionally sync favourites, channel groups, hidden items, and your Home Assistant connection across paired devices.
+- **Independent clients & Home Assistant**: Every paired device keeps its own favourites, channel groups, settings and Home Assistant connection.
 - **Rooted TV updates & remote support**: Offer signed updates over your LAN and manage rooted TVs from the console.
 
 ### Provisioning dashboard
