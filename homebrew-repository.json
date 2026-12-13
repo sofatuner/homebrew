@@ -4,21 +4,21 @@
       "id": "com.sofatuner.app",
       "title": "Sofatuner",
       "iconUri": "https://raw.githubusercontent.com/sofatuner/homebrew/main/icon130.png",
-      "manifestUrl": "https://github.com/sofatuner/homebrew/releases/download/v0.23.0/com.sofatuner.app.manifest.json",
+      "manifestUrl": "https://github.com/sofatuner/homebrew/releases/download/v0.24.0/com.sofatuner.app.manifest.json",
       "manifest": {
         "id": "com.sofatuner.app",
-        "version": "0.23.0",
+        "version": "0.24.0",
         "type": "web",
         "title": "Sofatuner",
         "appDescription": "TV player for your own Xtream Codes and M3U sources",
         "iconUri": "https://raw.githubusercontent.com/sofatuner/homebrew/main/icon130.png",
         "sourceUrl": "https://github.com/sofatuner/homebrew",
         "rootRequired": "optional",
-        "ipkUrl": "https://github.com/sofatuner/homebrew/releases/download/v0.23.0/com.sofatuner.app_0.23.0_all.ipk",
+        "ipkUrl": "https://github.com/sofatuner/homebrew/releases/download/v0.24.0/com.sofatuner.app_0.24.0_all.ipk",
         "ipkHash": {
-          "sha256": "f67455941da45452361da3c0b89ae7b13e748ed4f7bc2d863a332ce97efe77fe"
+          "sha256": "fd7ef7a1c40036b02d527545fe65ca0b44706d502eb4a23fbcff9fef628b45eb"
         },
-        "ipkSize": 2183218
+        "ipkSize": 2188222
       },
       "shortDescription": "IPTV player for your own Xtream Codes and M3U sources: live TV, guide, catch-up, movies, series, timeshift and recording.",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/sofatuner/homebrew/main/description.html"
