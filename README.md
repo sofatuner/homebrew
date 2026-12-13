@@ -88,9 +88,15 @@ Manage paired TVs and phones, inspect playback health, edit sources, settings, a
 
 #### Recordings
 
-Monitor active recordings and downloads, see disk usage and pool capacity, cancel scheduled timers, and browse or watch saved recordings.
+Monitor live TV, series, and catch-up recordings, configure automatic expiration (default 90 days) and notification lead time, mark recordings as **Keep** to prevent auto-deletion, cancel scheduled timers, and watch saved recordings.
 
 ![Provisioning dashboard — Recordings tab](screenshots/provision-recordings.png)
+
+#### VOD Downloads
+
+Track active movie and series downloads with live transfer rates and ETAs, and browse, watch, or bulk-manage downloaded VOD titles (exempt from automatic expiration).
+
+![Provisioning dashboard — VOD Downloads tab](screenshots/provision-downloads.png)
 
 #### Accounts
 
@@ -103,6 +109,12 @@ Manage the shared Xtream Codes account pool, see which device is using or borrow
 Track app versions across paired devices, trigger updates on rooted TVs, and monitor TV updater check-ins.
 
 ![Provisioning dashboard — Updates tab](screenshots/provision-updates.png)
+
+#### Logs
+
+Inspect a persistent, secret-redacting audit log of all home server interactions — including distributed TV update packages, client pairings, profile syncs, pool leases, recordings, remote support, and sign-in events — with category, actor, level, and search filters plus JSON export.
+
+![Provisioning dashboard — Logs tab](screenshots/provision-logs.png)
 
 ### Quick start
 
