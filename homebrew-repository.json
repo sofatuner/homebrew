@@ -16,7 +16,7 @@
         "rootRequired": "optional",
         "ipkUrl": "https://github.com/sofatuner/homebrew/releases/download/v0.24.0/com.sofatuner.app_0.24.0_all.ipk",
         "ipkHash": {
-          "sha256": "fd7ef7a1c40036b02d527545fe65ca0b44706d502eb4a23fbcff9fef628b45eb"
+          "sha256": "cc9974fc1449750ff882b0e7f0d51bf520d2067e58b1b48bdac459bd5a43d9b5"
         },
         "ipkSize": 2188222
       },
